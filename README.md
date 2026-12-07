@@ -5,21 +5,20 @@
 </picture>
 
 <p align="center">
-  <a href="./arc-1-students"><img alt="Arc 1: students" src="https://img.shields.io/badge/arc_1-students-FF5A1F?style=flat-square&labelColor=0B0B0A"></a>
-  <a href="./arc-2-ai-builders"><img alt="Arc 2: AI builders" src="https://img.shields.io/badge/arc_2-AI_builders-A19D92?style=flat-square&labelColor=0B0B0A"></a>
+  <a href="#-skills"><img alt="Skills" src="https://img.shields.io/badge/skills-in_progress-FF5A1F?style=flat-square&labelColor=0B0B0A"></a>
   <a href="https://agentskills.io"><img alt="Agent Skills standard" src="https://img.shields.io/badge/format-Agent_Skills-F2EFE7?style=flat-square&labelColor=0B0B0A"></a>
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-F2EFE7?style=flat-square&labelColor=0B0B0A"></a>
   <a href="https://shlokbam.in"><img alt="shlokbam.in" src="https://img.shields.io/badge/shlokbam.in-↗-FF5A1F?style=flat-square&labelColor=0B0B0A"></a>
 </p>
 
 <p align="center">
-  <b>Open-source skills for Claude and any agent that supports the Agent Skills standard.</b><br>
-  Each one asks about your situation first, does the exact parts with code,<br>
+  <b>Open-source agent skills for people building with AI.</b><br>
+  Each one asks about your setup first, does the exact parts with code,<br>
   and gives you the same structured output every time.
 </p>
 
 <p align="center">
-  <a href="#-the-arcs">The arcs</a> &nbsp;·&nbsp;
+  <a href="#-skills">Skills</a> &nbsp;·&nbsp;
   <a href="#-install-a-skill">Install</a> &nbsp;·&nbsp;
   <a href="#-what-is-a-skill">What is a skill</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/shlokbam/">Follow on LinkedIn</a>
@@ -27,34 +26,13 @@
 
 <br>
 
-## ▪ The arcs
+## ▪ Skills
 
-<a href="./arc-1-students">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/arc-1-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/arc-1-light.png">
-    <img alt="Arc 1: Skills for students" src="assets/readme/arc-1-dark.png" width="100%">
-  </picture>
-</a>
-
-| | Skill | What it does | |
+| | Skill | What it does | Category |
 | :-- | :-- | :-- | :-- |
-| `01` | **Prompt Upgrader** | Better prompts, fewer tokens, with the numbers to prove it | ![soon](https://img.shields.io/badge/17_Dec-FF5A1F?style=flat-square) |
-| `02` | **Storage Doctor** | Free space on Mac or Windows, delete nothing by mistake | ![soon](https://img.shields.io/badge/soon-A19D92?style=flat-square) |
-| `03` | **Decision Matrix** | Choose between options by your own criteria | ![soon](https://img.shields.io/badge/soon-A19D92?style=flat-square) |
-| | *More every Tuesday and Thursday* | | |
+| | *The first skill is being built and tested.* | | |
 
-<br>
-
-<a href="./arc-2-ai-builders">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/arc-2-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/arc-2-light.png">
-    <img alt="Arc 2: Skills for AI builders" src="assets/readme/arc-2-dark.png" width="100%">
-  </picture>
-</a>
-
-For people shipping with LLMs. Starts after Arc 1.
+Every skill lives in its own folder under [`skills/`](./skills), with a README showing real example output. New skills ship when they're properly tested, not on a schedule.
 
 <br>
 
@@ -87,7 +65,7 @@ For people shipping with LLMs. Starts after Arc 1.
 
 ## ▪ Install a skill
 
-**1. Download** the skill's folder from this repo.
+**1. Download** the skill's folder from [`skills/`](./skills).
 
 **2. Add it to your AI**
 
@@ -103,10 +81,10 @@ Upload the skill as a ZIP of its folder in the app's skills settings. Each skill
 
 ```bash
 # for every project
-cp -r <skill-folder> ~/.claude/skills/
+cp -r skills/<skill-name> ~/.claude/skills/
 
 # or for one project
-cp -r <skill-folder> .claude/skills/
+cp -r skills/<skill-name> .claude/skills/
 ```
 </details>
 
