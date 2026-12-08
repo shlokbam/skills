@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="#-skills"><img alt="Skills" src="https://img.shields.io/badge/skills-in_progress-FF5A1F?style=flat-square&labelColor=0B0B0A"></a>
+  <a href="#-skills"><img alt="Skills" src="https://img.shields.io/badge/skills-1-FF5A1F?style=flat-square&labelColor=0B0B0A"></a>
   <a href="https://agentskills.io"><img alt="Agent Skills standard" src="https://img.shields.io/badge/format-Agent_Skills-F2EFE7?style=flat-square&labelColor=0B0B0A"></a>
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-F2EFE7?style=flat-square&labelColor=0B0B0A"></a>
   <a href="https://shlokbam.in"><img alt="shlokbam.in" src="https://img.shields.io/badge/shlokbam.in-↗-FF5A1F?style=flat-square&labelColor=0B0B0A"></a>
@@ -30,9 +30,9 @@
 
 | | Skill | What it does | Category |
 | :-- | :-- | :-- | :-- |
-| | *The first skill is being built and tested.* | | |
+| `01` | **[Prompt Upgrader](./skills/prompt-upgrader)** | Turns a rough prompt into a structured one, with a side-by-side comparison and an honest token report | AI engineering |
 
-Every skill lives in its own folder under [`skills/`](./skills), with a README showing real example output. New skills ship when they're properly tested, not on a schedule.
+Every skill lives in its own folder under [`skills/`](./skills), with a README showing real example output. New skills ship when they're properly tested, not on a schedule. Ready-to-upload ZIPs for the Claude app are in [`dist/`](./dist).
 
 <br>
 

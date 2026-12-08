@@ -1,0 +1,70 @@
+<!doctype html>
+<!--
+Full report, made only when the user asks for it. Replace every {{…}}.
+Rows: one <tr> per rubric check; marks are ✅ 🟡 ❌. Remove the <footer> for "branding: off".
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt Upgrader report · {{TITLE}}</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  :root{--bg:#F2EFE7;--surface:#EAE7DC;--hair:#D2CCBD;--ink:#11110F;--muted:#5B584F;--accent:#B93A0B}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif}
+  main{max-width:880px;margin:0 auto;padding:48px 24px}
+  .label{font:500 12px 'JetBrains Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent)}
+  h1{font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:44px;line-height:.95;letter-spacing:-1px;margin:12px 0 0}
+  .stop{display:inline-block;width:.2em;height:.2em;background:var(--accent);margin-left:.04em}
+  .lead{font:italic 24px/1.25 'Instrument Serif',serif;color:var(--muted);margin:12px 0 32px}
+  .glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:var(--surface);border:1px solid var(--hair);border-radius:12px;padding:20px;margin-bottom:32px}
+  .glance b{display:block;font-stretch:125%;font-weight:900;font-size:32px}
+  .glance .main b{color:var(--accent)}
+  .glance span{font:12px 'JetBrains Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  h2{font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:20px;margin:36px 0 12px}
+  pre{white-space:pre-wrap;background:var(--surface);border:1px solid var(--hair);border-radius:12px;padding:16px 18px;font:14px/1.6 'JetBrains Mono',monospace;margin:0}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{border-bottom:1px solid var(--hair);padding:8px 10px;text-align:left}
+  th{font:500 12px 'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+  td.c{text-align:center}
+  ul{padding-left:20px}
+  footer{margin-top:48px;border-top:1px solid var(--hair);padding-top:10px;display:flex;justify-content:space-between;font:11px 'JetBrains Mono',monospace;color:var(--muted)}
+  @media (max-width:600px){.glance{grid-template-columns:1fr}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="label">Prompt Upgrader · {{DATE}}</div>
+  <h1>Prompt report<span class="stop"></span></h1>
+  <p class="lead">{{ONE_LINE_VERDICT}}</p>
+
+  <section class="glance">
+    <div class="main"><b>{{O_SCORE}} → {{U_SCORE}}</b><span>Score /10</span></div>
+    <div><b>{{O_TOKENS}} → {{U_TOKENS}}</b><span>Tokens {{TOKEN_LABEL}}</span></div>
+    <div><b>{{CHANGE_COUNT}}</b><span>Changes made</span></div>
+  </section>
+
+  <h2>Upgraded prompt</h2>
+  <pre>{{UPGRADED_PROMPT}}</pre>
+
+  <h2>Your prompt vs the upgrade</h2>
+  <table>
+    <thead><tr><th>Check</th><th>Yours</th><th>Upgraded</th><th>Why</th></tr></thead>
+    <tbody>
+      <!-- {{ROWS}}: <tr><td>Role and context</td><td class="c">❌</td><td class="c">✅</td><td>Added who it's for</td></tr> -->
+    </tbody>
+  </table>
+
+  <h2>What changed</h2>
+  <ul>
+    <!-- {{CHANGES}}: <li>…</li> -->
+  </ul>
+
+  <h2>Your original prompt</h2>
+  <pre>{{ORIGINAL_PROMPT}}</pre>
+
+  <footer><span>Prompt Upgrader v1.0.0 · Ship the Skill by Shlok Bam · shlokbam.in</span><span>github.com/shlokbam/skills</span></footer>
+</main>
+</body>
+</html>

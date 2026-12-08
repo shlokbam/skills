@@ -14,7 +14,11 @@ skills/
     └── README.md     what it does, example output, install
 ```
 
-The first skill is being built and tested. See the [main README](../README.md) for how to install one.
+| Skill | What it does |
+| --- | --- |
+| [prompt-upgrader](./prompt-upgrader) | Turns a rough prompt into a structured one, with a side-by-side comparison and an honest token report |
+
+See the [main README](../README.md) for how to install one.
 
 ---
 
